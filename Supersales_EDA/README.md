@@ -49,9 +49,9 @@
 ### State Analysis
 - Top Performing States
 
-## 📈 Visualizations
+## Visualizations
 
-# 📊 Power BI Dashboard
+# Power BI Dashboard
 ### KPI Cards
 - Total Sales
 - Total Profit
@@ -92,6 +92,6 @@ Through this project, I learned:
 - Dashboard Design in Power BI
 - GitHub Project Documentation
 
-## Author
+## Project Author
 **Name:** *VINAY KAIRAMKONDA*  
 **Project:** Exploratory Data Analysis (EDA) on Superstore Retail Sales  
