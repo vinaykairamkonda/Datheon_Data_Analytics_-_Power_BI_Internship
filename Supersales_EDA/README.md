@@ -1,53 +1,97 @@
-# Superstore Sales Exploratory Data Analysis (EDA)
-
-## Project Overview
-This project analyzes the Superstore Sales dataset using Python to identify business trends and generate actionable insights.
+# Exploratory Data Analysis (EDA) on Superstore Retail Sales
 
 ## Objectives
-- Clean and preprocess the dataset
-- Analyze monthly sales trends
-- Compare sales and profit by category and region
-- Study customer segment performance
-- Understand the impact of discounts on profit
-- Generate business insights
+- Perform data cleaning and preprocessing.
+- Handle missing values and duplicate records.
+- Convert date columns and create Year-Month features.
+- Analyze customer purchase behavior.
+- Study monthly sales trends and seasonality.
+- Compare sales and profit across product categories, regions, and customer segments.
+- Analyze the relationship between discount and profit.
+- Build an interactive Power BI dashboard.
+- Generate executive business insights.
 
-## Tools Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+## Tools & Technologies
+- Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Power BI Desktop
 
-## Dataset
-Superstore Sales Dataset
+# Project Workflow
 
-## Analysis Performed
-- Data Cleaning
-- Missing Value Analysis
-- Duplicate Check
-- Feature Engineering (Year, Month, Year-Month)
-- Customer Purchase Analysis
+## 1. Data Cleaning
+## 2. Data Preprocessing
+## 3. Exploratory Data Analysis (EDA)
+
+### Customer Purchase Analysis
+- Top 10 Customers by Sales
+
+### Monthly Sales Trend
+- Monthly Sales Velocity
+- Sales Seasonality
+
+### Category Analysis
+- Sales by Category
+- Profit by Category
+
+### Region Analysis
+- Sales by Region
+- Profit by Region
+
+### Customer Segment Analysis
+- Consumer
+- Corporate
+- Home Office
+
+### Discount Analysis
+- Discount vs Profit Scatter Plot
+
+### Product Analysis
+- Top 10 Products by Sales
+
+### State Analysis
+- Top Performing States
+
+## Visualizations
+
+# Power BI Dashboard
+### KPI Cards
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Quantity
+
+### Charts
 - Monthly Sales Trend
-- Category-wise Analysis
-- Region-wise Analysis
-- Customer Segment Analysis
-- Discount vs Profit Analysis
-- Correlation Analysis
-- Top Products Analysis
+- Sales by Category
+- Sales by Region
+- Customer Segment Distribution
+- Discount vs Profit
+- Top Products
+- State-wise Sales
 
-## Business Insights
-- Identified top-performing product categories.
-- Compared regional sales and profits.
-- Analyzed customer segment contributions.
-- Observed monthly sales trends.
-- Evaluated the effect of discounts on profitability.
+### Slicer Filters
+- Year
+- Region
+- Category
+- Segment
 
-## Project Structure
+# Business Insights
 
-Superstore-EDA/
-│── Superstore_EDA.ipynb
-│── Superstore_Cleaned.csv
-│── requirements.txt
-│── README.md
-│── images/
+1. Technology generated the highest sales revenue.
+2. The West region contributed the highest overall sales.
+3. The Consumer segment generated the largest share of sales.
+4. Higher discounts generally resulted in lower profits.
+5. Sales showed seasonal growth during the final months of the year.
+6. A small number of customers and products contributed significantly to total revenue.
+
+## Learning Outcomes
+
+Through this project, I learned:
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization & Feature Engineering
+- Business Insight Generation
+- Dashboard Design in Power BI
+- GitHub Project Documentation
+
+## Project Author
+**Name:** *VINAY KAIRAMKONDA*  
+**Project:** Exploratory Data Analysis (EDA) on Superstore Retail Sales  
