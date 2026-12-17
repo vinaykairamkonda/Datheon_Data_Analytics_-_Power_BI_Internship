@@ -1,0 +1,211 @@
+# Customer Cohort & Churn Analytics Dashboard
+A complete **Power BI Data Analytics Project** that analyzes customer retention, churn behavior, and cohort trends using the **IBM Telco Customer Churn Dataset**. This project helps identify high-risk customer segments and provides actionable business insights to improve customer retention.
+
+---
+
+## 📌 Project Overview
+
+Customer churn is one of the biggest challenges for telecom and SaaS companies. This project uses **Power BI**, **DAX**, and **Excel** to analyze customer behavior and discover the factors that contribute to customer churn.
+
+The dashboard provides interactive visualizations that help business stakeholders understand:
+- Customer churn rate
+- Retention trends
+- Contract-wise churn
+- Internet service impact
+- Payment method analysis
+- Customer segmentation
+
+---
+
+## 🎯 Objectives
+
+- Analyze customer churn and retention behavior.
+- Identify high-risk customer segments.
+- Measure key business KPIs.
+- Build an interactive Power BI dashboard.
+- Generate business recommendations to reduce churn.
+
+---
+
+## 🛠️ Tools & Technologies
+
+- **Power BI Desktop**
+- **Microsoft Excel**
+- **DAX (Data Analysis Expressions)**
+
+---
+
+## 📂 Dataset
+
+**Dataset:** IBM Telco Customer Churn Dataset
+
+The dataset contains **7,043 customer records** with information such as:
+
+- Customer ID
+- Gender
+- Senior Citizen
+- Partner
+- Dependents
+- Tenure
+- Internet Service
+- Contract Type
+- Payment Method
+- Monthly Charges
+- Total Charges
+- Churn Status
+
+---
+
+## 📈 Dashboard KPIs
+
+- 👥 Total Customers
+- ❌ Churn Customers
+- 📉 Churn Rate
+- 💰 Average Monthly Charges
+- 📅 Average Customer Tenure
+
+---
+
+## 📊 Dashboard Visualizations
+
+- Customer Churn Distribution (Donut Chart)
+- Customer Churn by Contract Type
+- Customer Churn by Internet Service
+- Customer Churn by Tech Support
+- Customer Churn by Gender
+- Payment Method Analysis
+- Churn Trend by Tenure
+- Interactive Slicers for:
+  - Churn
+  - Gender
+  - Internet Service
+  - Payment Method
+  - Contract
+
+---
+
+## 📷 Dashboard Preview
+
+> Add your dashboard screenshot here.
+
+```text
+images/dashboard.png
+```
+
+---
+
+## 📌 DAX Measures Used
+
+```DAX
+Total Customers =
+COUNT(Customer[customerID])
+
+Churn Customers =
+CALCULATE(
+COUNT(Customer[customerID]),
+Customer[Churn] = "Yes"
+)
+
+Churn Rate % =
+DIVIDE(
+[Churn Customers],
+[Total Customers]
+)
+
+Avg Monthly Charge =
+AVERAGE(Customer[MonthlyCharges])
+
+Average Tenure =
+AVERAGE(Customer[tenure])
+```
+
+---
+
+## 📊 Key Insights
+
+- Total Customers: **7,043**
+- Approximately **27%** of customers have churned.
+- Month-to-month contracts have the highest churn.
+- Fiber Optic customers churn more frequently than DSL users.
+- Customers without Tech Support have a higher likelihood of churn.
+- Customers with longer tenure show better retention.
+
+---
+
+## 💡 Business Recommendations
+
+- Encourage customers to switch to long-term contracts.
+- Provide promotional offers for high-risk customers.
+- Bundle Tech Support and Security services.
+- Improve customer engagement during the first year.
+- Monitor customers with high monthly charges.
+
+---
+
+## 📁 Project Structure
+
+```text
+Customer-Cohort-Churn-Analytics/
+│
+├── Dataset/
+│   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│
+├── PowerBI/
+│   └── Customer Churn Dashboard.pbix
+│
+├── Excel/
+│   └── Customer_Churn_Analytics.xlsx
+│
+├── Images/
+│   └── dashboard.png
+│
+├── Report/
+│   └── Customer_Cohort_and_Churn_Analytics_Report.docx
+│
+└── README.md
+```
+
+---
+
+## 🚀 How to Run
+
+1. Clone this repository.
+2. Open the `.pbix` file in **Power BI Desktop**.
+3. If required, reconnect the dataset.
+4. Refresh the data model.
+5. Explore the dashboard using the slicers and visualizations.
+
+---
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained hands-on experience in:
+
+- Data Cleaning
+- Data Visualization
+- DAX Calculations
+- Dashboard Design
+- Customer Churn Analysis
+- Business Intelligence
+- KPI Reporting
+- Data Storytelling
+
+---
+
+## 📌 Future Improvements
+
+- Add Cohort Retention Heatmap
+- Predict customer churn using Machine Learning
+- Real-time dashboard with SQL integration
+- Customer Lifetime Value (CLV) analysis
+- Churn prediction model using Python
+
+---
+
+## 👨‍💻 Author
+
+**Vijji**
+
+Aspiring Data Analyst | Power BI | Excel | SQL | Python
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
