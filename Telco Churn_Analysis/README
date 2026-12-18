@@ -1,7 +1,9 @@
 # Customer Cohort & Churn Analytics Dashboard
 
 A complete **Power BI Data Analytics Project** that analyzes customer retention, churn behavior, and cohort trends using the **IBM Telco Customer Churn Dataset**. This project helps identify high-risk customer segments and provides actionable business insights to improve customer retention.
----
+
+--- 
+
 ## Project Overview
 
 Customer churn is one of the biggest challenges for telecom and SaaS companies. This project uses **Power BI**, **DAX**, and **Excel** to analyze customer behavior and discover the factors that contribute to customer churn.
@@ -12,19 +14,25 @@ The dashboard provides interactive visualizations that help business stakeholder
 - Internet service impact
 - Payment method analysis
 - Customer segmentation
+
 ---
+
 ## Objectives
 - Analyze customer churn and retention behavior.
 - Identify high-risk customer segments.
 - Measure key business KPIs.
 - Build an interactive Power BI dashboard.
 - Generate business recommendations to reduce churn.
+
 ---
+
 ## Tools & Technologies
 - **Power BI Desktop**
 - **Microsoft Excel**
 - **DAX**
+
 ---
+
 ## Dataset
 
 **Dataset:** IBM Telco Customer Churn Dataset
@@ -42,14 +50,18 @@ The dataset contains **7,043 customer records** with information such as:
 - Monthly Charges
 - Total Charges
 - Churn Status
+
 ---
+
 ## Dashboard KPIs
 - Total Customers
 - Churn Customers
 - Churn Rate
 - Average Monthly Charges
 - Average Customer Tenure
+
 ---
+
 ## Dashboard Visualizations
 - Customer Churn Distribution (Donut Chart)
 - Customer Churn by Contract Type
@@ -64,7 +76,9 @@ The dataset contains **7,043 customer records** with information such as:
   - Internet Service
   - Payment Method
   - Contract
+
 ---
+
 ## DAX Measures Used
 ```DAX
 Total Customers =
@@ -88,7 +102,9 @@ AVERAGE(Customer[MonthlyCharges])
 Average Tenure =
 AVERAGE(Customer[tenure])
 ```
+
 ---
+
 ## Key Insights
 - Total Customers: **7,043**
 - Approximately **27%** of customers have churned.
@@ -96,7 +112,9 @@ AVERAGE(Customer[tenure])
 - Fiber Optic customers churn more frequently than DSL users.
 - Customers without Tech Support have a higher likelihood of churn.
 - Customers with longer tenure show better retention.
+
 ---
+
 ## Business Recommendations
 
 - Encourage customers to switch to long-term contracts.
@@ -104,30 +122,8 @@ AVERAGE(Customer[tenure])
 - Bundle Tech Support and Security services.
 - Improve customer engagement during the first year.
 - Monitor customers with high monthly charges.
----
-## Project Structure
 
-```text
-Customer-Cohort-Churn-Analytics/
-│
-├── Dataset/
-│   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
-│
-├── PowerBI/
-│   └── Customer Churn Dashboard.pbix
-│
-├── Excel/
-│   └── Customer_Churn_Analytics.xlsx
-│
-├── Images/
-│   └── dashboard.png
-│
-├── Report/
-│   └── Customer_Cohort_and_Churn_Analytics_Report.docx
-│
-└── README.md
-```
 ---
+
 ## Author
-
 **VINAY KAIRAMKONDA**
